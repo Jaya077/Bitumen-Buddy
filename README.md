@@ -11,7 +11,7 @@ The project integrates computer vision, depth sensing, robotics, and sustainable
 
 - **Pothole Detection:** YOLOv8-based detection trained on an annotated pothole dataset.
 - **Volume Estimation:** Depth mapping using a Time-of-Flight (ToF) camera to estimate pothole volume by comparing the road surface with a calibrated reference plane.
-- **Automated Filling:** Estimates the required filling material based on pothole volume and controls the dispensing mechanism accordingly.
+- **Manual Filling:** Estimates the required filling time according to the volume estimated and the area of dispensing the filling material , then manuale remote based system is deployed to open the lid of filling material for the estimated time.
 - **Sustainable Repair Material:** Uses aggregates coated with recycled LDPE plastic and bitumen emulsion.
 
 ## System Workflow
@@ -19,7 +19,7 @@ The project integrates computer vision, depth sensing, robotics, and sustainable
 1. ESP32-CAM captures road images and transmits them wirelessly.
 2. YOLOv8 detects potholes in the captured images.
 3. A ToF camera captures depth information to estimate pothole volume.
-4. The estimated volume determines the required quantity of repair material.
+4. The estimated volume determines the time for which the lid of the filling material should be open.
 5. The robot dispenses the material to fill the detected pothole.
 
 ## Hardware & Technologies
